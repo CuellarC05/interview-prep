@@ -1,0 +1,18 @@
+# Source documents (not for public repo)
+*.pdf
+*.docx
+*.png
+*.txt
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Keep the generated HTML, generator script, and README
+!interview-prep.html
+!generate_interview_prep.py
+!README.md

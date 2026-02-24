@@ -966,8 +966,8 @@ def generate_html():
 </div>
 
 <div class="footer">
-    Hibbs Institute for Business &amp; Economic Research — The University of Texas at Tyler<br>
-    <a href="https://www.uttyler.edu/hibbs/" target="_blank">uttyler.edu/hibbs</a> &nbsp;|&nbsp;
+    <strong>Cecilia Cuellar, Ph.D.</strong> — Economist | Research Analyst<br>
+    <a href="https://www.uttyler.edu/hibbs/" target="_blank">Hibbs Institute for Business &amp; Economic Research</a> — The University of Texas at Tyler<br>
     Generated for interview prep — not for public distribution
 </div>
 

@@ -45,6 +45,5 @@ An interactive, single-file web app for preparing for media interviews. Built fo
 
 ## Author
 
-**Hibbs Institute for Business & Economic Research**  
-The University of Texas at Tyler  
-[uttyler.edu/hibbs](https://www.uttyler.edu/hibbs/)
+**Cecilia Cuellar, Ph.D.** — Economist | Research Analyst  
+[Hibbs Institute for Business & Economic Research](https://www.uttyler.edu/hibbs/) — The University of Texas at Tyler
